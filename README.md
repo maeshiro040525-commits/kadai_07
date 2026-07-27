@@ -1,3 +1,5 @@
+メール: gs-review@example.com / パスワード: Gs-Review-2026
+
 # G's課題 提出README（php04 SESSION & LOGIN）
 
 ## ① 課題名 ／ 主要ファイル

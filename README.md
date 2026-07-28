@@ -1,4 +1,4 @@
-メール: gs-review@example.com / パスワード: Gs-Review-2026
+メール: gs-review@example.com / パスワード: Gs-Review-2026!
 
 # G's課題 提出README（php04 SESSION & LOGIN）
 
